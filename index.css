@@ -197,3 +197,54 @@ ul {
   object-fit: cover;
   border-radius: 20px 65px 20px 65px;
 }
+
+/* ========================= 
+   FEATURES SECTION 
+========================== */
+
+.features {
+  grid-area: features;
+  padding: 90px 0;
+  background-color: white;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 35px 25px;
+  border-radius: 14px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+}
+
+.feature-icon {
+  width: 65px;
+  height: 65px;
+  background-color: #dbeafe;
+  color: #2563eb;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  margin: 0 auto 20px;
+}
+
+.feature-card h3 {
+  color: #102a43;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #64748b;
+}

@@ -248,3 +248,712 @@ ul {
 .feature-card p {
   color: #64748b;
 }
+
+* Make one card span two columns */
+        .feature-card.highlight {
+            grid-column: span 2;
+            background-color: #102a43;
+            color: white;
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            align-items: center;
+            text-align: left;
+            gap: 20px;
+        }
+
+        .feature-card.highlight h3,
+        .feature-card.highlight p {
+            color: white;
+        }
+
+        .feature-card.highlight .feature-icon {
+            margin: 0;
+            background-color: #f59e0b;
+            color: white;
+        }
+
+        /* =========================
+           COURSES SECTION
+        ========================== */
+
+        .courses {
+            grid-area: courses;
+            padding: 90px 0;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card {
+            background-color: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+            display: grid;
+            grid-template-rows: 220px 1fr;
+        }
+
+        .course-image img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .course-content {
+            padding: 25px;
+            display: grid;
+            grid-template-rows: auto auto 1fr auto;
+            gap: 12px;
+        }
+
+        .course-category {
+            color: #2563eb;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .course-content h3 {
+            color: #102a43;
+            font-size: 23px;
+        }
+
+        .course-content p {
+            color: #64748b;
+        }
+
+        .course-details {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .course-details span {
+            color: #475569;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* =========================
+           STATISTICS SECTION
+        ========================== */
+
+        .stats {
+            grid-area: stats;
+            background-color: #2563eb;
+            padding: 70px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stat-box {
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-right: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .stat-box:last-child {
+            border-right: none;
+        }
+
+        .stat-box h3 {
+            font-size: 42px;
+        }
+
+        .stat-box p {
+            color: #dbeafe;
+        }
+
+        /* =========================
+           TESTIMONIALS
+        ========================== */
+
+        .testimonials {
+            grid-area: testimonials;
+            padding: 90px 0;
+            background-color: white;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 25px;
+        }
+
+        .testimonial-card {
+            background-color: #f8fafc;
+            border-left: 5px solid #2563eb;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+        }
+
+        .testimonial-card:nth-child(1) {
+            grid-column: 1 / 8;
+        }
+
+        .testimonial-card:nth-child(2) {
+            grid-column: 8 / 13;
+        }
+
+        .testimonial-card:nth-child(3) {
+            grid-column: 1 / 6;
+        }
+
+        .testimonial-card:nth-child(4) {
+            grid-column: 6 / 13;
+        }
+
+        .testimonial-card p {
+            color: #475569;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .student {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .student-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #dbeafe;
+            display: grid;
+            place-items: center;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        .student h4 {
+            color: #102a43;
+        }
+
+        .student span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* =========================
+           CONTACT SECTION
+        ========================== */
+
+        .contact {
+            grid-area: contact;
+            padding: 90px 0;
+            background-color: #eaf2ff;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            color: #102a43;
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .contact-list li {
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .contact-form {
+            background-color: white;
+            padding: 35px;
+            border-radius: 16px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            box-shadow: 0 15px 40px rgba(37, 99, 235, 0.1);
+        }
+
+        .form-group {
+            display: grid;
+            gap: 8px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            font: inherit;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #2563eb;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            grid-column: 1 / -1;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        .footer {
+            grid-area: footer;
+            background-color: #0f172a;
+            color: white;
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .footer-about p {
+            color: #94a3b8;
+            margin-top: 15px;
+            max-width: 350px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 18px;
+        }
+
+        .footer-column ul {
+            display: grid;
+            gap: 10px;
+        }
+
+        .footer-column a {
+            color: #94a3b8;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            margin-top: 45px;
+            border-top: 1px solid #334155;
+            padding-top: 25px;
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================== */
+
+        @media (max-width: 900px) {
+            .hero-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-text p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                max-width: 650px;
+                margin: 0 auto;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stat-box:nth-child(2) {
+                border-right: none;
+            }
+          }
+
+            /* =========================
+           TESTIMONIALS
+        ========================== */
+
+        .testimonials {
+            grid-area: testimonials;
+            padding: 90px 0;
+            background-color: white;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 25px;
+        }
+
+        .testimonial-card {
+            background-color: #f8fafc;
+            border-left: 5px solid #2563eb;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+        }
+
+        .testimonial-card:nth-child(1) {
+            grid-column: 1 / 8;
+        }
+
+        .testimonial-card:nth-child(2) {
+            grid-column: 8 / 13;
+        }
+
+        .testimonial-card:nth-child(3) {
+            grid-column: 1 / 6;
+        }
+
+        .testimonial-card:nth-child(4) {
+            grid-column: 6 / 13;
+        }
+
+        .testimonial-card p {
+            color: #475569;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .student {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .student-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #dbeafe;
+            display: grid;
+            place-items: center;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        .student h4 {
+            color: #102a43;
+        }
+
+        .student span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* =========================
+           CONTACT SECTION
+        ========================== */
+
+        .contact {
+            grid-area: contact;
+            padding: 90px 0;
+            background-color: #eaf2ff;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            color: #102a43;
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .contact-list li {
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .contact-form {
+            background-color: white;
+            padding: 35px;
+            border-radius: 16px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            box-shadow: 0 15px 40px rgba(37, 99, 235, 0.1);
+        }
+
+        .form-group {
+            display: grid;
+            gap: 8px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            font: inherit;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #2563eb;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            grid-column: 1 / -1;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        .footer {
+            grid-area: footer;
+            background-color: #0f172a;
+            color: white;
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .footer-about p {
+            color: #94a3b8;
+            margin-top: 15px;
+            max-width: 350px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 18px;
+        }
+
+        .footer-column ul {
+            display: grid;
+            gap: 10px;
+        }
+
+        .footer-column a {
+            color: #94a3b8;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            margin-top: 45px;
+            border-top: 1px solid #334155;
+            padding-top: 25px;
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================== */
+
+        @media (max-width: 900px) {
+            .hero-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-text p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                max-width: 650px;
+                margin: 0 auto;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stat-box:nth-child(2) {
+                border-right: none;
+            }
+
+            .testimonial-card:nth-child(1),
+            .testimonial-card:nth-child(2),
+            .testimonial-card:nth-child(3),
+            .testimonial-card:nth-child(4) {
+                grid-column: span 6;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* =========================
+           MOBILE RESPONSIVENESS
+        ========================== */
+
+        @media (max-width: 650px) {
+            .navbar {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero-text h1 {
+                font-size: 42px;
+            }
+
+            .section-heading h2 {
+                font-size: 30px;
+            }
+
+            .feature-card.highlight {
+                grid-column: span 1;
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .feature-card.highlight .feature-icon {
+                margin: 0 auto;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-box {
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            }
+
+            .stat-box:last-child {
+                border-bottom: none;
+            }
+
+            .testimonial-card:nth-child(1),
+            .testimonial-card:nth-child(2),
+            .testimonial-card:nth-child(3),
+            .testimonial-card:nth-child(4) {
+                grid-column: 1 / -1;
+            }
+
+            .contact-form {
+                grid-template-columns: 1fr;
+                padding: 25px;
+            }
+
+            .form-group.full-width,
+            .contact-form button {
+                grid-column: span 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-about p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
